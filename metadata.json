@@ -1,8 +1,0 @@
-{
-  "name": "Seed Haven BD",
-  "description": "Bangladeshi online seed store specializing in vegetable seeds, fruit seeds, flower seeds, and rooftop gardening seed combo packages.",
-  "requestFramePermissions": [],
-  "majorCapabilities": [
-    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
-  ]
-}
