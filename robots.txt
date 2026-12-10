@@ -4,5 +4,6 @@ Disallow: /admin
 Disallow: /account
 Disallow: /checkout
 Disallow: /cart
+Disallow: /wishlist
 
 Sitemap: https://shbdshop.com/sitemap.xml
